@@ -84,7 +84,7 @@ public class nilaiMhs06 {
             }
 
             System.out.print("Apakah ingin memasukkan data mahasiswa lain? (yes/no): ");
-            lagi = sc.next();
+            lagi = sc.nextLine().trim();
             
         } while (lagi.equalsIgnoreCase("yes"));   
     } 
